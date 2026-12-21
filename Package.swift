@@ -13,7 +13,7 @@ let package = Package(
             targets: ["Rudder-Intercom"]),
     ],
     dependencies: [
-        .package(name: "Intercom", url: "https://github.com/intercom/intercom-ios-sp", .exact("17.2.1")),
+        .package(name: "Intercom", url: "https://github.com/intercom/intercom-ios-sp", .upToNextMajor(from: "17.2.1")),
         .package(name: "Rudder", url: "https://github.com/rudderlabs/rudder-sdk-ios", from: "1.0.0"),
     ],
 
