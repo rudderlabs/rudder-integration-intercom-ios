@@ -17,10 +17,18 @@ More information on RudderStack can be found [here](https://github.com/rudderlab
 
 1. Add [Intercom](http://intercom.com) as a destination in the [Dashboard](https://app.rudderstack.com/).
 
-2. Rudder-Intercom is available through [CocoaPods](https://cocoapods.org). To install it, add the following line to your Podfile and followed by `pod install`:
+2. Rudder-Intercom is available through [Swift Package Manager](https://www.swift.org/documentation/package-manager/). In Xcode, go to **File > Add Package Dependencies**, enter `https://github.com/rudderlabs/rudder-integration-intercom-ios` and add the `Rudder-Intercom` product. Or add it to your `Package.swift`:
+
+```swift
+.package(url: "https://github.com/rudderlabs/rudder-integration-intercom-ios", from: "1.2.0")
+```
+
+> **Note:** CocoaPods trunk is read-only, so Rudder-Intercom is no longer published to CocoaPods. The versions already published there keep working. New features, fixes and maintenance releases ship only through Swift Package Manager. Use SPM, or move to it, to get the latest updates.
+
+Existing CocoaPods users can keep using:
 
 ```ruby
-pod 'Rudder-Intercom', '1.2.0'
+pod 'Rudder-Intercom'
 ```
 
 ## Initialize ```RSClient```
